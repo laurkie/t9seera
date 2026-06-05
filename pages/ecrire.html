@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/ecrire.css">
+</head>
+<body>
+
+    <header>
+        <div id="burger">☰</div>
+        <!-- Barre verticale -->
+        <div class="menu-bar" id="menu-toggle">
+            <span id="menu-text">MENU</span>
+        </div>
+
+        <!-- couche de fondu permanente -->
+        <div id="menu-fade"></div>
+
+        <!-- menu -->
+        <div id="side-menu">
+            <nav>
+                <a href="../index.html">Accueil</a>
+                <a href="../pages/vol1.html">Écouter vol.1</a>
+                <a href="../pages/ecrire.html">Écrire</a>
+                <a href="../pages/apropos.html">À propos</a> 
+            </nav>
+        </div>
+
+        <h1>COLÈRE JE TE FUIS, COLÈRE JE T'HABITE</h1>
+
+    </header>
+
+    <main>
+
+        <!-- mots flottants -->
+        <div id="floating-messages"></div>
+
+        <!-- bloc central -->
+        <section class="guestbook-box">
+
+            <h2>laisser une trace</h2>
+
+            <textarea
+            id="message-input"
+            placeholder="un mot, une sensation, une colère, une pensée..."
+            ></textarea>
+
+            <button id="submit-message">
+            envoyer
+            </button>
+
+        </section>
+
+        </main>
+
+    <script src="../scripts/ecrire.js"></script>
+    
+</body>
+</html>
